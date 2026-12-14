@@ -27,93 +27,12 @@ a {
   background: #020819;
 }
 
-.site-header {
-  background: #1b1c1d;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.24);
-}
-
-.header-inner {
-  width: min(1120px, calc(100% - 32px));
-  min-height: 96px;
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-}
-
-.logo-link {
-  display: inline-flex;
-  align-items: center;
-}
-
-.logo {
-  width: 118px;
-  max-height: 78px;
-  height: auto;
-  display: block;
-  object-fit: contain;
-}
-
-.main-nav {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.nav-link {
-  min-width: 92px;
-  padding: 10px 14px;
-  border: 1px solid #d8d8d8;
-  border-radius: 6px;
-  color: #d8d8d8;
-  text-align: center;
-  font-weight: 600;
-  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
-}
-
-.nav-link:hover,
-.nav-link.active {
-  background: #f5b400;
-  border-color: #f5b400;
-  color: #1b1c1d;
-}
-
 .page-main {
   flex: 1;
   width: 100%;
 }
 
-.home-view {
-  width: 100%;
-  min-height: calc(100vh - 132px);
-  display: flex;
-  align-items: center;
-  background: linear-gradient(135deg, #020819 0%, #061122 48%, #020819 100%);
-}
-
-.home-banner-frame {
-  width: min(1180px, calc(100% - 32px));
-  margin: 0 auto;
-  overflow: hidden;
-  border: 1px solid rgba(245, 180, 0, 0.24);
-  border-radius: 8px;
-  background: #020819;
-  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.34);
-}
-
-.hero-image {
-  width: 100%;
-  display: block;
-  aspect-ratio: 1983 / 793;
-  object-fit: contain;
-  object-position: center;
-}
-
 .about-view,
-.projects-view,
 .contact-view {
   width: min(1040px, calc(100% - 32px));
   margin: 40px auto;
@@ -128,15 +47,13 @@ a {
 }
 
 .about-copy h1,
-.projects-view h1,
 .contact-view h1 {
   margin: 0 0 18px;
   color: #f5b400;
   font-size: clamp(2rem, 4vw, 3rem);
 }
 
-.about-copy p,
-.project-card p {
+.about-copy p {
   color: #d8dbe8;
   font-size: var(--fs-lg);
   line-height: 1.7;
@@ -597,70 +514,6 @@ a {
 }
 
 .credential-empty strong {
-  color: #ffffff;
-}
-
-.projects-intro {
-  max-width: 720px;
-  margin: -6px 0 24px;
-  color: #d8dbe8;
-  font-size: var(--fs-lg);
-  line-height: 1.6;
-}
-
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-}
-
-.project-card {
-  min-height: 180px;
-  padding: 24px;
-  border: 1px solid rgba(245, 180, 0, 0.34);
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.05);
-}
-
-.project-card-link {
-  display: block;
-  transition: border-color 180ms ease, transform 180ms ease, background-color 180ms ease;
-}
-
-.project-card-link:hover {
-  transform: translateY(-3px);
-  border-color: rgba(245, 180, 0, 0.78);
-  background: rgba(255, 255, 255, 0.08);
-}
-
-.project-level {
-  display: inline-flex;
-  width: fit-content;
-  margin-bottom: 14px;
-  padding: 6px 10px;
-  border-radius: 999px;
-  background: rgba(245, 180, 0, 0.16);
-  color: #f5b400;
-  font-size: var(--fs-xs);
-  font-weight: 600;
-  text-transform: uppercase;
-}
-
-.project-card h2 {
-  margin: 0 0 10px;
-  color: #ffffff;
-}
-
-.project-card small {
-  display: block;
-  margin-top: 18px;
-  color: #f5b400;
-  font-weight: 600;
-}
-
-.project-card strong {
-  display: inline-block;
-  margin-top: 18px;
   color: #ffffff;
 }
 
@@ -3255,43 +3108,7 @@ a {
   color: #93c5fd;
 }
 
-.site-footer {
-  padding: 18px;
-  background: #020819;
-  color: #f5b400;
-  text-align: center;
-}
-
 @media (max-width: 720px) {
-  .header-inner {
-    min-height: auto;
-    padding: 18px 0;
-    flex-direction: column;
-  }
-
-  .logo {
-    width: 104px;
-    max-height: 70px;
-  }
-
-  .main-nav {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .nav-link {
-    min-width: 0;
-  }
-
-  .curriculum-link {
-    grid-column: 1 / -1;
-  }
-
-  .hero-image {
-    aspect-ratio: 3 / 1;
-  }
-
   .about-view {
     grid-template-columns: 1fr;
     gap: 28px;
@@ -3320,10 +3137,6 @@ a {
 
   .credential-stats div:last-child {
     grid-column: 1 / -1;
-  }
-
-  .project-grid {
-    grid-template-columns: 1fr;
   }
 
   .case-hero,
@@ -3481,10 +3294,6 @@ a {
 }
 
 @media (min-width: 721px) and (max-width: 980px) {
-  .project-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .balf-stats {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
