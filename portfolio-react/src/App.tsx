@@ -1,4 +1,5 @@
 import { HashRouter, Route, Routes } from 'react-router-dom';
+import ScrollToTop from './components/ScrollToTop';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Home from './pages/Home';
@@ -22,10 +23,12 @@ import ProjetoSecurityHeaders from './pages/ProjetoSecurityHeaders';
 import ProjetoSalesforcePortfolioApp from './pages/ProjetoSalesforcePortfolioApp';
 import ProjetoSalvadorAbas from './pages/ProjetoSalvadorAbas';
 import Contato from './pages/Contato';
+import NaoEncontrada from './pages/NaoEncontrada';
 
 export default function App() {
   return (
     <HashRouter>
+      <ScrollToTop />
       <div className="app-shell">
         <div className="bg-orbs" aria-hidden="true">
           <span />
@@ -57,6 +60,7 @@ export default function App() {
             <Route path="/projetos/salesforce-portfolio-app" element={<ProjetoSalesforcePortfolioApp />} />
             <Route path="/projetos/salvador-de-abas" element={<ProjetoSalvadorAbas />} />
             <Route path="/contato" element={<Contato />} />
+            <Route path="*" element={<NaoEncontrada />} />
           </Routes>
         </main>
         <Footer />

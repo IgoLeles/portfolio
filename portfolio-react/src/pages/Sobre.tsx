@@ -11,20 +11,14 @@ type CategoryFilter = 'Todas as categorias' | CredentialCategory;
 
 const skills = [
   'Salesforce Development', 'Apex', 'LWC', 'Flow', 'SOQL', 'SOSL',
-  'Experience Cloud', 'Agentforce', 'Data Cloud', 'Copado', 'APIs REST',
+  'Experience Cloud', 'Agentforce', 'Data 360', 'Copado', 'APIs REST',
   'Node.js', 'Angular', 'JavaScript', 'AWS', 'DevSecOps', 'QA Automation',
 ];
 
-const credentialHighlights = [
-  'Copado Certified Copado Data 360',
-  'Copado Certified Agentia Advanced',
-  'Copado Certified Copado AI',
-  'Flosum Certified Professional',
-  'Flosum Certified Expert',
+const trainingPrograms = [
   'OSF Academy - Salesforce Developer Core',
   'Formação Salesforce BALF360 - Operação Vértice',
   'Sottelli Training Force - Administração Salesforce',
-  'Agentblazer Champion 2026',
 ];
 
 const verifiedBadges = [
@@ -195,10 +189,10 @@ export default function Sobre() {
           </div>
 
           <div className="about-section">
-            <h2>Credenciais em destaque</h2>
+            <h2>Programas de formação</h2>
             <ul className="credential-list">
-              {credentialHighlights.map((credential) => (
-                <li key={credential}>{credential}</li>
+              {trainingPrograms.map((program) => (
+                <li key={program}>{program}</li>
               ))}
             </ul>
           </div>
@@ -229,8 +223,8 @@ export default function Sobre() {
           <span className="eyebrow">Experiência e formação</span>
           <h2 id="professional-history-title">Trajetória profissional</h2>
           <p>
-            Experiência profissional separada dos projetos e programas de formação,
-            conforme o currículo atualizado.
+            Cargos e empresas desde 2018. Projetos e programas de formação aparecem
+            em seções próprias.
           </p>
         </div>
 

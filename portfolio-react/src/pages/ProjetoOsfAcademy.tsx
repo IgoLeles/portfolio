@@ -32,8 +32,8 @@ export default function ProjetoOsfAcademy() {
   const conceptImage = `${assetBase}img/osf-academy-concept.png`;
 
   return (
-    <section className="case-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+    <section className="case-page osf-page">
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>
@@ -119,12 +119,10 @@ export default function ProjetoOsfAcademy() {
       </div>
 
       <article className="case-panel case-wide">
-        <h2>Como essa landing page ajuda o portfólio</h2>
+        <h2>Código no GitHub</h2>
         <p>
-          Em vez de exigir que o visitante leia diretamente a estrutura do repositório, a
-          página apresenta o projeto como uma narrativa: problema, execução, tecnologias e
-          resultado. Isso facilita a leitura para recrutadores, lideranças técnicas e pessoas
-          que querem entender rapidamente o valor do projeto.
+          O repositório reúne as entregas do programa, com Apex, LWC e testes. Esta
+          página resume o contexto, o que foi feito e as tecnologias usadas.
         </p>
       </article>
     </section>

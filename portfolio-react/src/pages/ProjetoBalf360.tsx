@@ -30,7 +30,7 @@ export default function ProjetoBalf360() {
 
   return (
     <section className="case-page balf-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>
@@ -83,9 +83,8 @@ export default function ProjetoBalf360() {
         <div>
           <h2>Evidências visuais</h2>
           <p>
-            Os recortes mostram o balanço da jornada e o certificado de conclusão. Eles
-            ajudam o visitante a entender rapidamente a dimensão da formação e os marcos
-            alcançados.
+            O painel mostra o balanço da jornada, com missões, conquistas e ranking. O
+            certificado registra a conclusão das 85 horas de formação.
           </p>
         </div>
         <div className="visual-gallery">

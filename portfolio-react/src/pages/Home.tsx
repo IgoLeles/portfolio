@@ -11,7 +11,7 @@ const highlights = [
 const stack = [
   { label: 'Apex', tone: 'sf' }, { label: 'LWC', tone: 'sf' }, { label: 'Flow', tone: 'sf' },
   { label: 'SOQL / SOSL', tone: 'sf' }, { label: 'Experience Cloud', tone: 'sf' },
-  { label: 'Agentforce', tone: 'sf' }, { label: 'Data Cloud', tone: 'sf' }, { label: 'Copado', tone: 'sf' },
+  { label: 'Agentforce', tone: 'sf' }, { label: 'Data 360', tone: 'sf' }, { label: 'Copado', tone: 'sf' },
   { label: 'DevSecOps', tone: 'sec' }, { label: 'QA Automation', tone: 'sec' },
   { label: 'APIs REST · Node.js · AWS', tone: 'neutral' },
 ];
@@ -21,7 +21,7 @@ const tracks = [
     icon: Cloud,
     tone: 'sf',
     title: 'Salesforce',
-    text: 'Apps em Experience Cloud, automações com Flow e Apex, Data 360 e Agentforce.',
+    text: 'Apps na plataforma Salesforce, automações com Flow e Apex, Data 360 e Agentforce.',
     examples: 'BALF360 · Salesforce Portfolio App',
   },
   {
@@ -35,13 +35,13 @@ const tracks = [
     icon: BadgeCheck,
     tone: 'qa',
     title: 'Qualidade',
-    text: 'Cada app vem com o seu case de QA: Vitest, Testing Library e Playwright E2E.',
+    text: 'Quatro apps têm case de QA próprio, com Vitest, Testing Library ou Playwright E2E.',
     examples: 'Dashboard · E-commerce · CEP',
   },
 ];
 
 const hand = [
-  { code: 'SF', tone: 'sf', img: 'balf', title: 'BALF360 — Operação Vértice', hook: 'Uma jornada Salesforce em fases.', href: '/projetos/balf360' },
+  { code: 'SF', tone: 'sf', img: 'balf', title: 'BALF360 - Operação Vértice', hook: 'Uma jornada Salesforce em fases.', href: '/projetos/balf360' },
   { code: 'SF', tone: 'sf', img: 'app', title: 'Salesforce Portfolio App', hook: 'Portfólio dentro da própria org.', href: '/projetos/salesforce-portfolio-app' },
   { code: 'SEC', tone: 'sec', img: 'headers', title: 'Security Headers Analyzer', hook: 'Quais headers faltam e por quê.', href: '/projetos/security-headers' },
   { code: 'QA', tone: 'qa', img: 'dash', title: 'Dashboard Financeiro', hook: 'Cada número bate com as transações.', href: '/projetos/dashboard-financeiro' },

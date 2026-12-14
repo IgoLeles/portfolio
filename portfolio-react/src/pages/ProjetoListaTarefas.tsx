@@ -124,11 +124,11 @@ export default function ProjetoListaTarefas() {
 
   return (
     <section className="case-page todo-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>
-          <span className="eyebrow">Projeto intermediário</span>
+          <span className="eyebrow">Laboratório</span>
           <h1>Lista de Tarefas</h1>
           <p>
             Um organizador com cadastro, conclusão, filtros e persistência local. A evolução

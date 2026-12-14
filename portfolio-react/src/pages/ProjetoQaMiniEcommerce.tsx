@@ -102,7 +102,7 @@ export default function ProjetoQaMiniEcommerce() {
 
   return (
     <section className="case-page qa-page qa-e2e-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>

@@ -26,7 +26,7 @@ const cases: CaseCard[] = [
   {
     id: 'balf',
     track: 'sf',
-    title: 'BALF360 — Operação Vértice',
+    title: 'BALF360 - Operação Vértice',
     hook: 'Uma jornada Salesforce em fases, do Flow ao Agentforce.',
     description: 'Case visual sobre a Operação Vértice, reunindo formação, gamificação, conquistas e prática com Flow, Data 360, Agentforce e Apex.',
     stack: 'Salesforce · Agentforce · Data 360 · Apex',
@@ -38,7 +38,7 @@ const cases: CaseCard[] = [
     track: 'sf',
     title: 'Salesforce Portfolio App',
     hook: 'Um portfólio construído dentro da própria org.',
-    description: 'Aplicação de portfólio dentro do Salesforce, com objetos customizados, relatórios, dashboard e publicação via Experience Cloud.',
+    description: 'Aplicação de portfólio dentro do Salesforce, com objetos customizados, relatórios e dashboard. A publicação via Experience Cloud está planejada.',
     stack: 'Salesforce Admin · Experience Cloud',
     href: '/projetos/salesforce-portfolio-app',
     cta: 'Ver arquitetura',
@@ -147,7 +147,7 @@ export default function Projetos() {
         <span className="kicker">Cases</span>
         <h1>Escolha uma carta</h1>
         <p>
-          Cada carta é um case. Toque para virar e ver stack, testes e links. O naipe indica a
+          Cada carta é um case. Vire para ver stack, testes e links. O naipe indica a
           trilha: Salesforce, AppSec ou Front + QA.
         </p>
       </header>
@@ -198,7 +198,7 @@ export default function Projetos() {
                   <img src={`${assetBase}img/cases/${item.id}.svg`} alt="" loading="lazy" />
                   <span className="deck-title">{item.title}</span>
                   <span className="deck-hook">{item.hook}</span>
-                  <span className="deck-hint">Toque para virar</span>
+                  <span className="deck-hint">Virar carta</span>
                   <span className="card-index card-index-bottom" aria-hidden="true">
                     <b>{track.code}</b>
                     <i />
@@ -225,7 +225,7 @@ export default function Projetos() {
                         {item.qaHref && (
                           <Link to={item.qaHref} className="btn-outline">Ver QA</Link>
                         )}
-                        <span className="deck-hint-back">Toque para desvirar</span>
+                        <span className="deck-hint-back">Virar carta</span>
                       </div>
                     </div>
                   )}
