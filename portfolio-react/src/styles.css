@@ -739,7 +739,7 @@ a {
 }
 
 .case-summary div {
-  padding: 22px;
+  padding: 24px;
 }
 
 .case-summary strong {
@@ -756,11 +756,11 @@ a {
 .case-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  gap: 16px;
 }
 
 .case-panel {
-  padding: 26px;
+  padding: 24px;
 }
 
 .case-panel h2 {
@@ -783,7 +783,7 @@ a {
   grid-template-columns: 320px 1fr;
   gap: 22px;
   align-items: center;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .case-visual a {
@@ -833,15 +833,11 @@ a {
   font-weight: 700;
 }
 
-.balf-page .case-hero h1 {
-  color: #ff5b00;
-}
-
 .balf-stats {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 14px;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .balf-stats div {
@@ -882,22 +878,18 @@ a {
 }
 
 .case-wide {
-  margin-top: 18px;
-}
-
-.calculator-page .case-hero h1 {
-  color: #f5b400;
+  margin-top: 16px;
 }
 
 .calculator-layout {
   display: grid;
   grid-template-columns: minmax(280px, 420px) 1fr;
-  gap: 18px;
+  gap: 16px;
   align-items: stretch;
 }
 
 .calculator-shell {
-  padding: 22px;
+  padding: 24px;
   border: 1px solid rgba(245, 180, 0, 0.38);
   border-radius: 8px;
   background: #0f1525;
@@ -972,7 +964,7 @@ a {
 .todo-layout {
   display: grid;
   grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.92fr);
-  gap: 18px;
+  gap: 16px;
   align-items: start;
 }
 
@@ -1133,7 +1125,7 @@ a {
 .cep-layout {
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(360px, 1.1fr);
-  gap: 18px;
+  gap: 16px;
   align-items: stretch;
 }
 
@@ -1316,10 +1308,6 @@ a {
   justify-content: center;
 }
 
-.salesforce-portfolio-page .case-hero h1 {
-  color: #4fc3ff;
-}
-
 .salesforce-portfolio-page .case-summary div,
 .salesforce-portfolio-page .case-panel {
   border-color: rgba(79, 195, 255, 0.3);
@@ -1350,7 +1338,7 @@ a {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
-  margin-top: 18px;
+  margin-top: 16px;
 }
 
 .data-model-grid div {
@@ -1380,15 +1368,11 @@ a {
   align-items: center;
 }
 
-.finance-page .case-hero h1 {
-  color: #19d08f;
-}
-
 .finance-dashboard,
 .finance-grid,
 .shop-layout {
   display: grid;
-  gap: 18px;
+  gap: 16px;
 }
 
 .finance-toolbar,
@@ -1464,7 +1448,7 @@ a {
 .finance-panel,
 .cart-panel,
 .shop-toolbar {
-  padding: 22px;
+  padding: 24px;
 }
 
 .finance-panel h2,
@@ -1477,7 +1461,7 @@ a {
   height: 260px;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 18px;
+  gap: 16px;
   align-items: end;
   padding: 18px 8px 0;
 }
@@ -1600,17 +1584,13 @@ a {
   text-align: center;
 }
 
-.ecommerce-page .case-hero h1 {
-  color: #f5b400;
-}
-
 .shop-layout {
   align-items: start;
 }
 
 .shop-catalog {
   display: grid;
-  gap: 18px;
+  gap: 16px;
 }
 
 .shop-categories {
@@ -1695,7 +1675,7 @@ a {
   position: sticky;
   top: 24px;
   display: grid;
-  gap: 18px;
+  gap: 16px;
   border-color: rgba(245, 180, 0, 0.34);
 }
 
@@ -1773,10 +1753,6 @@ a {
   line-height: 1.5;
 }
 
-.devsecops-page .case-hero h1 {
-  color: #9addff;
-}
-
 .devsecops-page .case-summary div,
 .devsecops-page .case-panel {
   border-color: rgba(154, 221, 255, 0.28);
@@ -1784,7 +1760,7 @@ a {
 
 .devsecops-shell {
   display: grid;
-  gap: 18px;
+  gap: 16px;
 }
 
 .readiness-panel,
@@ -1799,13 +1775,13 @@ a {
 .readiness-panel {
   display: grid;
   gap: 16px;
-  padding: 22px;
+  padding: 24px;
 }
 
 .readiness-panel div:first-child {
   display: flex;
   justify-content: space-between;
-  gap: 18px;
+  gap: 16px;
   align-items: center;
 }
 
@@ -1894,7 +1870,7 @@ a {
 .devsecops-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(320px, 0.42fr);
-  gap: 18px;
+  gap: 16px;
   align-items: start;
 }
 
@@ -1964,8 +1940,8 @@ a {
   position: sticky;
   top: 24px;
   display: grid;
-  gap: 18px;
-  padding: 22px;
+  gap: 16px;
+  padding: 24px;
 }
 
 .security-report h2,
@@ -2005,14 +1981,10 @@ a {
   color: #19d08f;
 }
 
-.password-policy-page .case-hero h1 {
-  color: #f5b400;
-}
-
 .password-policy-shell {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(340px, 0.46fr);
-  gap: 18px;
+  gap: 16px;
   align-items: start;
 }
 
@@ -2025,8 +1997,8 @@ a {
 
 .policy-builder {
   display: grid;
-  gap: 18px;
-  padding: 22px;
+  gap: 16px;
+  padding: 24px;
 }
 
 .policy-profiles {
@@ -2119,7 +2091,7 @@ a {
   top: 24px;
   display: grid;
   gap: 16px;
-  padding: 22px;
+  padding: 24px;
 }
 
 .policy-result div:first-child {
@@ -2158,10 +2130,6 @@ a {
   white-space: pre-wrap;
 }
 
-.risk-classification-page .case-hero h1 {
-  color: #ff8f8f;
-}
-
 .risk-classification-page .case-summary div,
 .risk-classification-page .case-panel {
   border-color: rgba(255, 143, 143, 0.3);
@@ -2170,7 +2138,7 @@ a {
 .risk-shell {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(340px, 0.46fr);
-  gap: 18px;
+  gap: 16px;
   align-items: start;
 }
 
@@ -2185,7 +2153,7 @@ a {
 .risk-simulator-panel {
   display: grid;
   gap: 16px;
-  padding: 22px;
+  padding: 24px;
 }
 
 .risk-filter-bar {
@@ -2285,7 +2253,7 @@ a {
   top: 24px;
   display: grid;
   gap: 16px;
-  padding: 22px;
+  padding: 24px;
 }
 
 .risk-score-card,
@@ -2350,8 +2318,8 @@ a {
 .risk-matrix-panel {
   display: grid;
   gap: 16px;
-  margin-top: 18px;
-  padding: 22px;
+  margin-top: 16px;
+  padding: 24px;
 }
 
 .risk-matrix-panel div:first-child {
@@ -2420,10 +2388,6 @@ a {
   color: #061122;
 }
 
-.security-headers-page .case-hero h1 {
-  color: #9addff;
-}
-
 .security-headers-page .case-summary div,
 .security-headers-page .case-panel {
   border-color: rgba(154, 221, 255, 0.3);
@@ -2432,7 +2396,7 @@ a {
 .headers-shell {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(340px, 0.46fr);
-  gap: 18px;
+  gap: 16px;
   align-items: start;
 }
 
@@ -2447,7 +2411,7 @@ a {
 .headers-builder {
   display: grid;
   gap: 16px;
-  padding: 22px;
+  padding: 24px;
 }
 
 .headers-scenarios {
@@ -2550,7 +2514,7 @@ a {
   top: 24px;
   display: grid;
   gap: 16px;
-  padding: 22px;
+  padding: 24px;
 }
 
 .headers-grade,
@@ -2642,8 +2606,8 @@ a {
 .headers-config-panel {
   display: grid;
   gap: 16px;
-  margin-top: 18px;
-  padding: 22px;
+  margin-top: 16px;
+  padding: 24px;
 }
 
 .headers-config-panel div {
@@ -2711,10 +2675,6 @@ a {
   color: #f5b400;
 }
 
-.qa-page .case-hero h1 {
-  color: #f5b400;
-}
-
 .qa-page .case-summary div {
   border-color: rgba(52, 211, 153, 0.32);
   background: rgba(52, 211, 153, 0.055);
@@ -2727,8 +2687,8 @@ a {
 .qa-overview-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  margin-bottom: 18px;
+  gap: 16px;
+  margin-bottom: 16px;
 }
 
 .qa-panel-label {
@@ -2783,7 +2743,7 @@ a {
 .qa-risk-panel,
 .qa-test-panel,
 .qa-defect-panel {
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .qa-section-heading {
@@ -2974,7 +2934,7 @@ a {
 .qa-api-flow-panel,
 .qa-contract-panel,
 .qa-api-example {
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .qa-api-flow {
@@ -3092,7 +3052,7 @@ a {
 
 .qa-e2e-flow-panel,
 .qa-business-panel {
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .qa-e2e-flow {
@@ -3117,7 +3077,7 @@ a {
 }
 
 .qa-e2e-flow span {
-  margin-bottom: 18px;
+  margin-bottom: 16px;
   color: #60a5fa;
   font: 800 0.8rem/1 "Consolas", "Courier New", monospace;
 }
@@ -3175,7 +3135,7 @@ a {
 .qa-data-lineage-panel,
 .qa-reconciliation-panel,
 .qa-improvements-panel {
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .qa-data-lineage {

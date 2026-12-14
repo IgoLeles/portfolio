@@ -32,7 +32,7 @@ export default function ProjetoOsfAcademy() {
   const conceptImage = `${assetBase}img/osf-academy-concept.png`;
 
   return (
-    <section className="case-page">
+    <section className="case-page osf-page">
       <Link to="/projetos" className="back-link">Voltar para projetos</Link>
 
       <div className="case-hero">

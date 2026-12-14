@@ -859,6 +859,232 @@ body {
 
 .contact-button:hover { background: rgba(255, 255, 255, 0.12); }
 
+/* ---------- Páginas de case ---------- */
+
+.case-page {
+  --tone: var(--gold);
+  --tone-soft: var(--gold-soft);
+  --tone-bg: rgba(245, 180, 0, 0.14);
+  --case-blur: blur(22px) saturate(170%);
+  width: var(--container);
+  margin: 48px auto 40px;
+  color: var(--text);
+}
+
+.case-page:is(.balf-page, .salesforce-portfolio-page, .osf-page) {
+  --tone: var(--sf);
+  --tone-soft: var(--sf-soft);
+  --tone-bg: rgba(79, 195, 255, 0.12);
+}
+
+.case-page:is(.devsecops-page, .password-policy-page, .risk-classification-page, .security-headers-page) {
+  --tone: var(--sec);
+  --tone-soft: var(--sec-soft);
+  --tone-bg: rgba(25, 208, 143, 0.12);
+}
+
+.case-page .back-link { font-weight: 500; }
+.case-page .back-link:hover { color: var(--gold-soft); }
+.case-page .eyebrow { color: var(--tone); }
+
+.case-page .case-hero h1 {
+  margin: 0 0 16px;
+  color: var(--text-strong);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.25rem, 4vw, 3.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+.case-page :is(h2, h3) {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.case-page .case-panel h2 { font-size: 1.5rem; letter-spacing: -0.02em; line-height: 1.2; }
+.case-page .case-hero p { color: var(--text-soft); font-size: 1.1rem; }
+.case-page .case-panel :is(p, li) { color: var(--text-soft); font-size: 1rem; line-height: 1.6; }
+
+/* Painéis externos: mesmo vidro da Home e do Sobre */
+.case-page :is(
+  .case-summary div,
+  .case-panel,
+  .balf-stats div,
+  .calculator-shell,
+  .todo-app-panel,
+  .cep-search-panel,
+  .cep-map-panel,
+  .finance-toolbar,
+  .finance-kpis div,
+  .finance-panel,
+  .cart-panel,
+  .shop-toolbar,
+  .product-card,
+  .readiness-panel,
+  .devsecops-controls,
+  .security-item,
+  .security-report,
+  .policy-builder,
+  .policy-result,
+  .risk-simulator-panel,
+  .risk-report,
+  .risk-matrix-panel,
+  .headers-builder,
+  .headers-report,
+  .headers-config-panel
+) {
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: var(--case-blur);
+  backdrop-filter: var(--case-blur);
+  box-shadow: var(--glass-shadow);
+}
+
+/* Blocos dentro dos painéis */
+.case-page :is(
+  .case-visual a,
+  .data-model-grid div,
+  .calculator-display,
+  .calculator-key,
+  .todo-item,
+  .cep-result div,
+  .cep-map-frame,
+  .finance-empty,
+  .cart-item,
+  .checkout-message,
+  .report-box,
+  .length-control,
+  .policy-controls button,
+  .policy-result pre,
+  .risk-scenario-card,
+  .risk-sliders div,
+  .risk-score-card,
+  .risk-score-comparison div,
+  .headers-scenario-card,
+  .headers-list button,
+  .headers-grade,
+  .headers-gaps li,
+  .headers-config-panel pre,
+  .qa-run-status,
+  .qa-risk-table,
+  .qa-contract-table,
+  .qa-reconciliation-table,
+  .qa-test-card,
+  .qa-defect-grid article,
+  .qa-api-flow > div,
+  .qa-api-example pre,
+  .qa-e2e-flow > div,
+  .qa-calculation > div,
+  .qa-data-lineage > div,
+  .qa-improvement-grid > div
+) {
+  border-radius: 14px;
+}
+
+.case-page :is(.case-visual a, .data-model-grid div, .cep-map-frame) { border-color: rgba(255, 255, 255, 0.1); }
+
+/* Campos e seletores */
+.case-page :is(
+  .todo-form input,
+  .todo-form select,
+  .cep-form input,
+  .finance-toolbar select,
+  .shop-toolbar input,
+  .devsecops-controls select,
+  .risk-simulator-panel select
+) {
+  border-color: rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+}
+
+/* Botões em pílula, como no resto do site */
+.case-page :is(
+  .case-actions a,
+  .case-actions button,
+  .todo-filters button,
+  .todo-form button,
+  .todo-remove,
+  .cep-form button,
+  .cep-examples button,
+  .cep-map-actions a,
+  .shop-categories button,
+  .product-card button,
+  .cart-item button,
+  .checkout-button,
+  .devsecops-controls button,
+  .status-options button,
+  .policy-profiles button,
+  .risk-filter-bar button,
+  .headers-scenarios button,
+  .headers-actions button,
+  .qa-filter button
+) {
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.case-page :is(.case-actions a, .case-actions button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-color: var(--glass-border);
+  background: var(--glass-bg);
+  color: var(--text-strong);
+  transition: background 0.18s;
+}
+
+.case-page :is(.case-actions a, .case-actions button):hover { background: rgba(255, 255, 255, 0.12); }
+
+.case-page :is(.case-actions a, .case-actions button):first-child {
+  border-color: var(--gold);
+  background: var(--gold);
+  color: var(--gold-ink);
+}
+
+.case-page :is(.case-actions a, .case-actions button):first-child:hover { background: var(--gold-soft); }
+
+/* Resumo, números e tags na cor da trilha */
+.case-page .case-summary strong { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; line-height: 1.2; }
+.case-page .case-summary span { display: block; margin-top: 4px; color: var(--tone-soft); font-size: 0.88rem; font-weight: 500; }
+.case-page .balf-stats strong { color: var(--tone); font-family: var(--font-display); font-weight: 600; }
+.case-page .balf-stats span { color: var(--text-soft); font-size: 0.88rem; }
+
+.case-page .case-tags { gap: 8px; }
+
+.case-page .case-tags span {
+  padding: 6px 12px;
+  background: var(--tone-bg);
+  color: var(--tone-soft);
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.case-page .case-visual a > span { color: var(--text-strong); font-weight: 500; }
+
+/* Painéis fixos param abaixo do menu */
+.case-page :is(.cart-panel, .security-report, .policy-result, .risk-report, .headers-report) { top: 96px; }
+
+/* O gráfico acompanha a altura do painel ao lado */
+.finance-grid > .finance-panel:first-child { display: flex; flex-direction: column; }
+.finance-grid .bar-chart { flex: 1; height: auto; min-height: 260px; align-items: stretch; margin-bottom: 12px; }
+.finance-grid .bar-group { grid-template-rows: minmax(0, 1fr) auto; }
+.finance-grid .bars { height: auto; min-height: 210px; }
+
+/* Evita texto apertado nos botões em telas médias e pequenas */
+@media (min-width: 721px) and (max-width: 980px) {
+  .case-page .security-checklist { grid-template-columns: 1fr; }
+  .case-page .risk-filter-bar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 720px) {
+  .case-page .qa-filter { display: flex; flex-wrap: wrap; }
+}
+
 /* ---------- Movimento e transparência reduzidos ---------- */
 
 @media (prefers-reduced-motion: reduce) {
@@ -882,6 +1108,11 @@ body {
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
     background: #0d1425;
+  }
+
+  .case-page {
+    --glass-bg: #0d1425;
+    --case-blur: none;
   }
 }
 
@@ -961,4 +1192,5 @@ body {
   .about-view { margin-top: 36px; gap: 28px; grid-template-columns: 1fr; }
   .about-photo-frame { position: static; }
   .contact-view { margin-top: 36px; padding: 32px 20px; }
+  .case-page { margin-top: 32px; }
 }
