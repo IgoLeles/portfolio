@@ -113,7 +113,7 @@ export default function ProjetoDashboardFinanceiro() {
           <h1>Dashboard Financeiro</h1>
           <p>
             Um painel para acompanhar entradas, saídas, saldo e categorias, com filtros
-            por mês e tipo de movimentação. A proposta é demonstrar leitura de dados,
+            por mês e categoria. A proposta é demonstrar leitura de dados,
             indicadores, gráficos e tomada de decisão em uma interface objetiva.
           </p>
           <div className="case-tags">

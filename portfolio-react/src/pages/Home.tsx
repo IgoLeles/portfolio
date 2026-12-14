@@ -21,7 +21,7 @@ const tracks = [
     icon: Cloud,
     tone: 'sf',
     title: 'Salesforce',
-    text: 'Apps em Experience Cloud, automações com Flow e Apex, Data 360 e Agentforce.',
+    text: 'Apps na plataforma Salesforce, automações com Flow e Apex, Data 360 e Agentforce.',
     examples: 'BALF360 · Salesforce Portfolio App',
   },
   {
@@ -35,7 +35,7 @@ const tracks = [
     icon: BadgeCheck,
     tone: 'qa',
     title: 'Qualidade',
-    text: 'Cada app vem com o seu case de QA: Vitest, Testing Library e Playwright E2E.',
+    text: 'Quatro apps têm case de QA próprio, com Vitest, Testing Library ou Playwright E2E.',
     examples: 'Dashboard · E-commerce · CEP',
   },
 ];

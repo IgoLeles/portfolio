@@ -38,7 +38,7 @@ const cases: CaseCard[] = [
     track: 'sf',
     title: 'Salesforce Portfolio App',
     hook: 'Um portfólio construído dentro da própria org.',
-    description: 'Aplicação de portfólio dentro do Salesforce, com objetos customizados, relatórios, dashboard e publicação via Experience Cloud.',
+    description: 'Aplicação de portfólio dentro do Salesforce, com objetos customizados, relatórios e dashboard. A publicação via Experience Cloud está planejada.',
     stack: 'Salesforce Admin · Experience Cloud',
     href: '/projetos/salesforce-portfolio-app',
     cta: 'Ver arquitetura',
