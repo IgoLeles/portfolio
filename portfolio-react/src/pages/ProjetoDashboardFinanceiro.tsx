@@ -105,11 +105,11 @@ export default function ProjetoDashboardFinanceiro() {
 
   return (
     <section className="case-page finance-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>
-          <span className="eyebrow">Projeto avançado</span>
+          <span className="eyebrow">Front + QA</span>
           <h1>Dashboard Financeiro</h1>
           <p>
             Um painel para acompanhar entradas, saídas, saldo e categorias, com filtros

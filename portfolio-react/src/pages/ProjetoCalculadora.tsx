@@ -85,11 +85,11 @@ export default function ProjetoCalculadora() {
 
   return (
     <section className="case-page calculator-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>
-          <span className="eyebrow">Projeto iniciante</span>
+          <span className="eyebrow">Laboratório</span>
           <h1>Calculadora Básica</h1>
           <p>
             Uma interface simples para praticar eventos, estado, renderização condicional

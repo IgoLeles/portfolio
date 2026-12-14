@@ -120,7 +120,7 @@ export default function ProjetoQaListaTarefas() {
 
   return (
     <section className="case-page qa-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>

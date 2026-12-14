@@ -171,7 +171,7 @@ export default function ProjetoDevSecOpsChecklist() {
 
   return (
     <section className="case-page devsecops-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>

@@ -124,11 +124,11 @@ export default function ProjetoMiniEcommerce() {
 
   return (
     <section className="case-page ecommerce-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>
-          <span className="eyebrow">Projeto avançado</span>
+          <span className="eyebrow">Front + QA</span>
           <h1>Mini E-commerce</h1>
           <p>
             Um fluxo de compra completo em pequena escala, com catálogo, busca,

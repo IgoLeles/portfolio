@@ -106,7 +106,7 @@ export default function ProjetoQaBuscadorCep() {
 
   return (
     <section className="case-page qa-page qa-api-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>

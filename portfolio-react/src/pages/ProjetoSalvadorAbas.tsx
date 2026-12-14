@@ -23,11 +23,11 @@ export default function ProjetoSalvadorAbas() {
 
   return (
     <section className="case-page tab-saver-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>
-          <span className="eyebrow">Projeto iniciante</span>
+          <span className="eyebrow">Laboratório</span>
           <h1>Salvador de Abas</h1>
           <p>
             Uma extensão para salvar abas abertas do navegador em um arquivo HTML organizado.

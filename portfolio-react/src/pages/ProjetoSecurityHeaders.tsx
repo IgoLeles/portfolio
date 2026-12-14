@@ -190,7 +190,7 @@ export default function ProjetoSecurityHeaders() {
 
   return (
     <section className="case-page security-headers-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>

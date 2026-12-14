@@ -192,7 +192,7 @@ export default function ProjetoClassificacaoRisco() {
 
   return (
     <section className="case-page risk-classification-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>

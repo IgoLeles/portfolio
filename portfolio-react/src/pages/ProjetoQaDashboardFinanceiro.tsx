@@ -108,7 +108,7 @@ export default function ProjetoQaDashboardFinanceiro() {
 
   return (
     <section className="case-page qa-page qa-data-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>

@@ -154,11 +154,11 @@ export default function ProjetoBuscadorCep() {
 
   return (
     <section className="case-page cep-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>
-          <span className="eyebrow">Projeto intermediário</span>
+          <span className="eyebrow">Front + QA</span>
           <h1>Buscador de CEP</h1>
           <p>
             Consulta de endereço por CEP usando API pública, com validação de entrada,

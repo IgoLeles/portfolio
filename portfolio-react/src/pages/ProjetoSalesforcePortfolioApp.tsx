@@ -48,7 +48,7 @@ export default function ProjetoSalesforcePortfolioApp() {
 
   return (
     <section className="case-page salesforce-portfolio-page">
-      <Link to="/projetos" className="back-link">Voltar para projetos</Link>
+      <Link to="/projetos" className="back-link">Voltar para cases</Link>
 
       <div className="case-hero">
         <div>
@@ -143,11 +143,9 @@ export default function ProjetoSalesforcePortfolioApp() {
         <div>
           <h2>Versão pública segura para GitHub</h2>
           <p>
-            Para transformar esse estudo em repositório público, a melhor abordagem é
-            publicar um README completo com arquitetura, tabela de objetos e campos,
-            exemplos fictícios de registros, prints recriados e próximos passos. Os
-            PDFs, telas originais de estudo e materiais internos ficam somente no
-            ambiente local.
+            O repositório público está planejado com README, arquitetura, tabela de
+            objetos e campos, registros fictícios e prints recriados. PDFs, telas
+            originais de estudo e materiais internos ficam fora dele.
           </p>
         </div>
         <div className="case-tags">
