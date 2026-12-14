@@ -11,7 +11,7 @@ type CategoryFilter = 'Todas as categorias' | CredentialCategory;
 
 const skills = [
   'Salesforce Development', 'Apex', 'LWC', 'Flow', 'SOQL', 'SOSL',
-  'Experience Cloud', 'Agentforce', 'Data Cloud', 'Copado', 'APIs REST',
+  'Experience Cloud', 'Agentforce', 'Data 360', 'Copado', 'APIs REST',
   'Node.js', 'Angular', 'JavaScript', 'AWS', 'DevSecOps', 'QA Automation',
 ];
 

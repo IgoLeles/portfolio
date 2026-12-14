@@ -24,7 +24,7 @@ export type Credential = {
   details?: string[];
 };
 
-export const credentialsUpdatedAt = '1º de novembro de 2026';
+export const credentialsUpdatedAt = '14 de dezembro de 2026';
 
 export const credentials: Credential[] = [
   { title: 'Copado Certified Copado Data 360', category: 'Salesforce e Salesforce DevOps', kind: 'Certificação', details: ['Emitida em 01/11/2026', 'ID 087119'] },
