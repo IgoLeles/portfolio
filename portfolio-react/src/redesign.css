@@ -888,6 +888,16 @@ h1, h2, h3, strong, b { font-weight: 600; }
 
 .contact-button:hover { background: rgba(255, 255, 255, 0.12); }
 
+/* Linha da ILQ Tecnologia (Home e Contato): separada por um fio fino, abaixo dos botões. */
+.ilq-cta {
+  max-width: 560px;
+  margin: 36px auto 0;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ilq-cta p { margin: 0 0 16px; color: var(--text-soft); font-size: var(--fs-sm); line-height: 1.6; }
+
 /* ---------- Páginas de case ---------- */
 
 .case-page {

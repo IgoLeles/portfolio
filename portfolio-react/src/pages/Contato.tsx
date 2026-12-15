@@ -1,10 +1,11 @@
 import { ExternalLink } from 'lucide-react';
+import IlqCta from '../components/IlqCta';
 
 export default function Contato() {
   return (
     <section className="contact-view glass">
       <span className="kicker">Contato</span>
-      <h1>Vamos conversar sobre o seu projeto?</h1>
+      <h1>Aberto a conversas sobre Salesforce, AppSec e QA.</h1>
       <div className="contact-links">
         <a
           href="https://www.linkedin.com/in/igoquaresma/"
@@ -27,6 +28,7 @@ export default function Contato() {
           <span>GitHub</span>
         </a>
       </div>
+      <IlqCta />
     </section>
   );
 }
