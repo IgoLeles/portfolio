@@ -118,7 +118,7 @@ export default function Sobre() {
         <div className="about-photo-frame">
           <img
             src={`${assetBase}img/igo-profile-real.png`}
-            alt="Igo Quaresma em retrato pessoal"
+            alt="Igo Quaresma sorrindo, de óculos e terno escuro, em um escritório"
             className="about-photo"
           />
           <div className="about-photo-identity">
