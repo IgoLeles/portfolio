@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, BadgeCheck, Cloud, ShieldCheck } from 'lucide-react';
+import IlqCta from '../components/IlqCta';
 
 const highlights = [
   { title: 'Copado Data 360', issuer: 'Copado', badge: 'copado-data360' },
@@ -59,11 +60,11 @@ export default function Home() {
             <span className="role-line">Salesforce Developer · Cybersecurity · Full Stack</span>
           </span>
           <h1>
-            Soluções <span className="gold">seguras</span>, testadas e prontas para produção.
+            Desenvolvimento com olhar de <span className="gold">segurança</span>: Salesforce, full stack e QA.
           </h1>
           <p className="home-lead">
             Quase 20 anos em TI, do suporte e da infraestrutura ao desenvolvimento full stack.
-            Formado em Defesa Cibernética: segurança e qualidade entram no projeto desde o primeiro commit.
+            Formado em Defesa Cibernética, levo segurança e testes para o dia a dia do desenvolvimento.
           </p>
           <div className="button-row">
             <Link to="/projetos" className="btn-gold btn-lg">
@@ -171,12 +172,13 @@ export default function Home() {
 
       <section className="glass home-contact">
         <img src={`${assetBase}img/logo-iq-small.png`} alt="" />
-        <h2>Vamos conversar sobre o seu projeto?</h2>
+        <h2>Aberto a conversas sobre Salesforce, AppSec e QA.</h2>
         <div className="button-row center">
-          <a className="btn-gold btn-lg" href="https://www.linkedin.com/in/igoquaresma/" target="_blank" rel="noreferrer">Falar no LinkedIn</a>
+          <a className="btn-gold btn-lg" href="https://www.linkedin.com/in/igoquaresma/" target="_blank" rel="noreferrer">LinkedIn</a>
           <a className="btn-glass glass" href="https://www.salesforce.com/trailblazer/igoquaresma" target="_blank" rel="noreferrer">Trailblazer</a>
           <a className="btn-glass glass" href="https://credly.com/users/ilq" target="_blank" rel="noreferrer">Credly</a>
         </div>
+        <IlqCta />
       </section>
     </div>
   );
