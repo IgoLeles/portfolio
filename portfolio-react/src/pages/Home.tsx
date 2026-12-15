@@ -161,7 +161,7 @@ export default function Home() {
       <section className="glass home-about">
         <div>
           <span className="kicker">Sobre</span>
-          <h2>Do suporte ao Salesforce, com segurança no centro</h2>
+          <h2>Do suporte ao Salesforce, foco em segurança.</h2>
           <p>
             Graduação em Defesa Cibernética, três pós-graduações em segurança e um diretório
             com todas as credenciais e cursos.
